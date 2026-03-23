@@ -159,3 +159,9 @@ async function startLeviata() {
 }
 
 startLeviata()
+const http = require('http');
+const port = process.env.PORT || 3000;
+http.createServer((req, res) => {
+  res.write("Leviatã está vivo!");
+  res.end();
+}).listen(port);
